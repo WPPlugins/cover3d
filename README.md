@@ -1,12 +1,13 @@
-![banner-1544x500](https://github.com/EpicoStudio/cover3d/assets/1451087/68dbf7ca-1d31-4be9-aaeb-5ab061d55b18)
+![banner-1544x500](https://github.com/EpicoStudio/cover3d/assets/1451087/b5735793-4fbc-4d8f-a26d-26709f62cc9b)
+
 # Cover3D
 
 * Donate link: https://ubr.link/donate-wp
 * Tags: cover, 3d, book cover, lead magnet, block
-* Tested up to: 6.2.2
+* Tested up to: 6.3
 * Requires at least: 5.9
 * Requires PHP: 7.0
-* Stable tag: 0.1.0
+* Stable tag: 0.2.0
 * License: GPL 2.0 or later
 
 Have an attractive 3D book cover that animates when you mouse over it, whether for decorative effect, increasing conversions, or generating leads.
@@ -53,4 +54,5 @@ No, this plugin works exclusively in the Block Editor.
 Since touchscreen devices do not include a “hover” state, the animation is disabled on them.
 
 ## How can I support the development of the Cover3D plugin?
-You can help with a [donation](https://ubr.link/donate-wp) or a [positive review](https://wordpress.org/support/plugin/cover3d/reviews/#new-post), if you find it useful.
+You can help with a [donation](https://ubr.link/donate-wp), by [visiting our website](https://epico.studio) or publishing a [positive review](https://wordpress.org/support/plugin/cover3d/reviews/#new-post), if you find it useful.
+
