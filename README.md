@@ -7,7 +7,7 @@
 * Tested up to: 6.3
 * Requires at least: 5.9
 * Requires PHP: 7.0
-* Stable tag: 0.2.0
+* Stable tag: 0.3.0
 * License: GPL 2.0 or later
 
 Have an attractive 3D book cover that animates when you mouse over it, whether for decorative effect, increasing conversions, or generating leads.
@@ -55,4 +55,3 @@ Since touchscreen devices do not include a “hover” state, the animation is d
 
 ## How can I support the development of the Cover3D plugin?
 You can help with a [donation](https://ubr.link/donate-wp), by [visiting our website](https://epico.studio) or publishing a [positive review](https://wordpress.org/support/plugin/cover3d/reviews/#new-post), if you find it useful.
-
