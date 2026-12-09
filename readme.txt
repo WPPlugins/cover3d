@@ -1,10 +1,10 @@
 === Cover3D ===
 Contributors:      pagelab, epicostudio
 Tags:              cover, 3d, book cover, lead magnet, block
-Tested up to:      6.9
+Tested up to:      7.2
 Requires at least: 6.1
 Requires PHP:      7.4
-Stable tag:        1.0.0
+Stable tag:        1.0.1
 License:           GPL 2.0 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Donate link:       https://ubr.link/donate-wp
@@ -22,7 +22,7 @@ You can select three book sizes, set the cover colors, and also insert a custom 
 == Installation ==
 
 = Automatic installation: =
-1. Open any post or page in your WordPress dashboard.
+1. Open any post or page in your WordPress.
 2. Click the main plus icon (+), located at the upper left corner of the editor, to add a new block.
 3. Type “Cover 3D” in the search field.
 4. Look for the plugin with this name in the list of available block plugins and click to install.
@@ -77,6 +77,12 @@ You can help with a [donation](https://ubr.link/donate-wp), by [visiting our web
 3. Block settings: you can add an image, choose the cover size, set colors and add an optional link.
 
 == Changelog ==
+
+= 1.0.1 =
+* Tested up to WordPress 7.2.
+* Fixed a fatal error on WordPress 6.1 and 6.2 (wp_get_loading_optimization_attributes() requires 6.3+).
+* Fixed the bundled Brazilian Portuguese translations not loading, both in the editor (JSON mapped to the wrong script) and on the front-end (.mo file missing the text domain prefix).
+* Fixed the "image not found" fallback colors leaking between multiple Cover3D blocks on the same page.
 
 = 1.0.0 =
 * Complete rewrite using native WordPress block development practices.
